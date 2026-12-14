@@ -1,3 +1,8 @@
+"""Fastest maze solver: bidirectional bitboard BFS, cell-level fallback.
+
+Reads a batch of mazes from /input/<id>.in (MAKEFUN_INPUT_DIR overrides)
+and writes the fewest-step count, or -1, per maze to /output/<id>.out.
+"""
 import os
 
 TABLE = bytes.maketrans(b'.#SE', b'1011')
